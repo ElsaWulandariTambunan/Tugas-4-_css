@@ -1,0 +1,67 @@
+/* Bagian I: Id Selector dan Class Selector */
+#judul1 {
+    color: red;
+    text-align: center;
+}
+
+.subjudul {
+    color: green;
+    font-style: italic;
+}
+
+/* Bagian II: Grouping Selector */
+h1, h2, h3 {
+    text-align: right;
+    color: blue;
+}
+
+/* Bagian III: CSS untuk Link */
+a:link {
+    color: blue;
+    text-decoration: none;
+}
+a:visited {
+    color: purple;
+}
+a:hover {
+    color: red;
+    text-decoration: underline;
+}
+a:active {
+    color: orange;
+}
+
+/* Bagian IV: Layout Web Top Index */
+header {
+    background-color: lightblue;
+    text-align: center;
+    padding: 50px;
+}
+
+nav {
+    background-color: #333;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+main {
+    padding: 20px;
+    text-align: justify;
+}
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
